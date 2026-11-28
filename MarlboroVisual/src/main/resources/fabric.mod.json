@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "marlborovisual",
+  "version": "${version}",
+  "name": "Marlboro Visual",
+  "description": "Visual client: watermark, arraylist, info HUD.",
+  "authors": ["marlboro"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.marlboro.visual.MarlboroVisualClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
